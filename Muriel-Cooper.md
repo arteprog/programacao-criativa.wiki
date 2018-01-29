@@ -1,1 +1,3 @@
-teste
+Muriel Cooper (1925 – Maio, 1994)
+
+> "Em 2001, eu era aluno de John Maeda por três anos e comecei a trabalhar com Casey Reas no que se tornaria o Processing, um projeto que visa facilitar a mesclar as disciplinas de design e código. É um descendente direto de bibliotecas do VLW, mais o lado pedagógico do que fizemos no ACG e finalmente, o desejo de desenhar com código — escrever programas curtos que são facilmente iterados, da mesma maneira que você trabalha com uma ideia em seu caderno. O nome VLW vive como o formato de fonte usado pelo Processing, que armazena informações exatamente da mesma forma que o tipo usado na Information Landscapes." ([Ben Fry, Muriel Cooper, 2017](https://medium.com/@ben_fry/these-are-remarks-i-prepared-for-a-panel-at-a-media-lab-event-celebrating-the-life-and-work-of-6e508da100f5))
